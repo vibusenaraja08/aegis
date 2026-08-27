@@ -1,0 +1,39 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-249f0a35-5827-4e80-b8a9-73c1bcd8a653)
+[8s] Status: Analyzing video content with AI...
+[16s] Status: Analysis completed
+[16s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/video_WhatsAppVideo2026-08-26at23.39.13_analysis_20260826_182251.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+The following analysis of the CCTV clip is provided for implementation planning purposes:
+
+### **Timeline Phases**
+*   **Phase 1: Normal Activity (00:00 – 00:10):** An elderly individual is seated and eating in a living room environment.
+*   **Phase 2: Assistance/Transition (00:11 – 00:16):** A second individual enters the frame to assist the elderly person in standing up.
+*   **Phase 3: Initial Incident (00:17 – 00:20):** A sudden flash/explosion occurs, followed by immediate smoke and fire onset.
+*   **Phase 4: Rapid Escalation and System Failure (00:21 – 00:39):** The room is consumed by smoke and fire, leading to the degradation and eventual failure of the camera's visual output.
+
+### **Smoke and Fire Dynamics**
+*   **Smoke Onset and Growth:** Smoke appears instantaneously at **00:17** following a bright flash. The growth is extremely rapid, reaching "room-filling" density by **00:20**, completely obscuring the far side of the room.
+*   **Visible Fire Onset and Growth:** A bright flash is visible at **00:17** near the couch/window area. Intense orange and white light, indicating active combustion, expands rapidly across the left side of the frame between **00:18 and 00:22**.
+
+### **Camera Visibility and Motion**
+*   **Camera Motion:** The camera remains in a **fixed, stationary position** throughout the recording.
+*   **Visibility Changes:**
+    *   **00:00 – 00:17:** Clear visibility of the room.
+    *   **00:18 – 00:27:** Visibility is rapidly lost due to thick, billowing smoke.
+    *   **00:28 – 00:39:** The image becomes severely distorted, blurred, and discolored (shifting to pink/purple hues). This suggests the camera lens or sensor is suffering from extreme heat damage or is being coated in melting material/heavy soot.
+
+### **Personnel Locations**
+*   **Number of People:** Two individuals are visible.
+*   **Locations:**
+    *   **Individual 1 (Elderly):** Initially seated in a recliner on the right side of the frame. Moves to a standing position in front of the chair just before the incident.
+    *   **Individual 2 (Assistant):** Enters from the right at **00:09** and stands immediately to the left of Individual 1 to provide physical support. Both are located in the center-right area of the room when the fire starts.
+
+### **Safety-Relevant Observable Cues**
+*   **Explosive Onset:** The fire does not smolder; it begins with a sudden, high-intensity flash, suggesting a highly flammable source or pressurized failure.
+*   **Extreme Speed of Spread:** The transition from a clear room to total obscuration and intense fire occurs in less than 5 seconds.
+*   **Equipment Vulnerability:** The rapid degradation of the video feed (within 10 seconds of onset) highlights the limited operational window for electronic monitoring equipment in high-heat fire scenarios.

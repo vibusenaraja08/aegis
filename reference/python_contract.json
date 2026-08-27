@@ -1,0 +1,15 @@
+{
+  "source": "reference/python_aegis",
+  "observedBehaviors": {
+    "normal_fire": { "riskBand": "HIGH", "decisionAvailable": true },
+    "escalation": { "baselineBand": "LOW", "terminalBand": "CRITICAL", "riskIncreases": true },
+    "network_failure": { "decisionAvailable": true },
+    "modality_failure": { "degradedDecision": true, "remainingEvidenceUsed": true },
+    "complete_outage": { "riskBand": "UNKNOWN", "routeStatus": "NO_SAFE_ROUTE" }
+  },
+  "numericReference": {
+    "normalFireScore": 67.1,
+    "escalationTerminalScore": 88.9,
+    "modalityFailureScore": 71.7
+  }
+}

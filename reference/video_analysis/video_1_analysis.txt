@@ -1,0 +1,42 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-6bc04ee8-f77b-498c-921d-10ef76dbef29)
+[8s] Status: Analyzing video content with AI...
+[16s] Status: Analysis completed
+[16s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/video_WhatsAppVideo2026-08-26at23.39.32_analysis_20260826_182232.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+Based on the CCTV footage, here is an analysis of the incident for implementation planning:
+
+### **1. Approximate Timeline Phases**
+*   **Initial Fire Phase (00:00 – 00:23):** A localized fire is visible on the kitchen counter. Two individuals enter the room and attempt to assess the situation.
+*   **Explosion/Flashover Phase (00:24 – 00:25):** A sudden, massive escalation occurs, resulting in a total whiteout of the camera sensor.
+*   **Post-Explosion/Obscuration Phase (00:26 – End):** The room is filled with thick smoke and debris, with intermittent flashes of light.
+
+### **2. Smoke Onset and Growth**
+*   **Onset:** Smoke is already visible at the start of the clip (00:00), accumulating near the ceiling.
+*   **Growth:** The smoke layer gradually thickens and descends between 00:00 and 00:23. Following the explosion at 00:24, the smoke becomes dense and opaque, completely filling the room and reducing visibility to near zero.
+
+### **3. Visible Fire Onset and Growth**
+*   **Onset:** A bright, localized fire is present on the counter next to the stove at 00:00.
+*   **Growth:** The fire remains relatively stable in size but intense until 00:23. At 00:24, there is a rapid and violent expansion (likely a gas explosion or flashover) that engulfs the entire right side of the frame before the screen goes white.
+
+### **4. Camera Obstruction and Visibility Changes**
+*   **00:00 – 00:23:** Visibility is clear, though slightly degraded by rising smoke.
+*   **00:24:** Total visibility loss due to extreme light intensity (sensor saturation) from the explosion.
+*   **00:25 – End:** Severe visibility obstruction caused by thick, swirling smoke and a lack of ambient light. The camera switches to infrared/low-light mode, but the density of the smoke continues to block most visual information.
+
+### **5. Number and Locations of Visible People**
+*   **Person 1 (Male, white t-shirt):** Enters from the left at 00:03, moves toward the fire, leaves briefly, and returns at 00:11. He remains near the refrigerator and counter until the explosion.
+*   **Person 2 (Female, striped shirt):** Enters from the bottom left at 00:08, crouching near the floor/lower cabinets. She remains in the kitchen area near Person 1 until the explosion.
+*   Both individuals are in close proximity to the fire source at the moment of the explosion (00:24).
+
+### **6. Camera Motion**
+*   The camera is **static** (fixed position) throughout the entire duration of the clip.
+
+### **7. Safety-Relevant Observable Cues**
+*   **Hazardous Proximity:** Both individuals remained in the kitchen for over 20 seconds while the fire was active, placing them in the direct path of the subsequent explosion.
+*   **Rapid Escalation:** The transition from a manageable-looking counter fire to a full-room explosion happened in less than one second.
+*   **Immediate Environmental Danger:** Post-explosion, the environment became immediately non-survivable or extremely hazardous due to total loss of visibility and heavy smoke inhalation risks.

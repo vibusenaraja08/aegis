@@ -1,0 +1,100 @@
+{
+  "fusion": {
+    "audioOffline": {
+      "confidence": 0.85,
+      "dataStatus": "PARTIAL",
+      "fusedEvidence": 0.711764705882353
+    },
+    "baseline": {
+      "confidence": 1.0,
+      "dataStatus": "AVAILABLE",
+      "fusedEvidence": 0.6950000000000001
+    },
+    "completeOutage": {
+      "confidence": 0.0,
+      "dataStatus": "UNKNOWN",
+      "fusedEvidence": null,
+      "unknown": true
+    },
+    "coverageGap": {
+      "coverageGap": true,
+      "dataStatus": "PARTIAL",
+      "fusedEvidence": 0.6
+    }
+  },
+  "priority": {
+    "baseline": {
+      "band": "P2_URGENT",
+      "score": 69.5
+    },
+    "missingDistress": {
+      "band": "P2_URGENT",
+      "distressAvailable": false,
+      "score": 71.1764
+    },
+    "ranking": [
+      "P-003",
+      "P-001",
+      "P-002",
+      "P-004",
+      "P-005"
+    ]
+  },
+  "routing": {
+    "coverageGap": {
+      "status": "PARTIAL",
+      "waypoints": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "criticalBypass": {
+      "maxHazard": 30.0,
+      "status": "SAFE",
+      "waypoints": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    "safe": {
+      "status": "SAFE",
+      "waypoints": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  "scenarios": {
+    "completeOutage": {
+      "riskBand": "UNKNOWN",
+      "riskScore": null,
+      "routeStatus": "NO_SAFE_ROUTE"
+    },
+    "escalation": {
+      "firstRisk": 9.1765,
+      "lastBand": "CRITICAL",
+      "lastRisk": 88.939,
+      "route": [
+        "Entry",
+        "BypassHall",
+        "SafeExit"
+      ],
+      "stepCount": 5
+    },
+    "networkFailure": {
+      "network": "OFFLINE",
+      "operational": "OPERATIONAL",
+      "riskAvailable": true
+    },
+    "normalFire": {
+      "riskBand": "HIGH",
+      "riskScore": 67.0701,
+      "routePassable": true
+    }
+  },
+  "source": "reference/python_aegis"
+}

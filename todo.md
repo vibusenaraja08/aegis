@@ -1,0 +1,54 @@
+# AEGIS Full Local Demo Checklist
+
+- [x] Inspect the new archive contents and identify the canonical backend modules.
+- [x] Copy or adapt the original FastAPI backend into the project without losing the existing reasoning and decision logic.
+- [x] Add a deterministic local replay controller for multiple CCTV videos and multiple sensors per category.
+- [x] Add backend endpoints for demo load, start, pause, resume, seek, restart, stop, reset, playback speed, and per-input cutoffs.
+- [x] Integrate replay evidence with fusion, risk, priority, route, and temporal decision responses.
+- [x] Connect the React dashboard to the local backend with graceful offline/local startup behavior.
+- [x] Remove the five benchmark scenarios from the judge-facing dashboard while retaining useful backend tests.
+- [x] Implement local video file selection, camera cards, sensor cards, manual cutoff controls, and escalation controls.
+- [x] Add a reproducible 60-second judge flow and local startup documentation.
+- [x] Run unit, API, frontend typecheck/build, and end-to-end smoke tests.
+- [x] Verify the dashboard at desktop and narrow laptop widths.
+- [x] Save a final checkpoint and deliver the project plus local run instructions.
+- [x] Port or explicitly map the original FastAPI backend logic into the new backend, or document a verified one-to-one adaptation of fusion, risk, priority, routing, and scenario behavior.
+- [x] Add dashboard error/offline states for failed backend queries, including retry guidance and safe fallback messaging.
+- [x] Verify the UI at an actual narrow laptop viewport and fix any responsive issues found.
+- [x] Add a verification step comparing the TypeScript engine against key outputs and behaviors from the preserved Python AEGIS reference for fusion, risk bands, priority, routing, and scenario progression.
+- [x] Add a persistent in-dashboard backend-unavailable banner with retry and safe stale-state messaging after initial data has loaded.
+- [x] Create a real parity fixture from captured outputs of the preserved Python AEGIS reference for fusion, risk bands, priority ordering, routing states, and escalation progression.
+- [x] Wire the parity test to consume the reference fixture and assert the TypeScript engine matches the agreed key outputs.
+- [x] Analyze the two supplied videos for visible phases such as smoke onset, fire escalation, obstruction, and people presence.
+- [x] Allow each supplied local video file to register as a camera feed and play inside its camera card.
+- [x] Add per-camera play/pause, 5-second rewind, and 5-second forward controls below the feed.
+- [x] Add visible deterministic person-tracking boxes and labels over local video playback.
+- [x] Couple video playback time to progressive smoke, fire, and camera-obstruction evidence and warning-rate changes.
+- [x] Expand the command surface to a larger browser-style viewport while keeping bottom navigation/icons visible.
+- [x] Add a top-right exit control with safe browser behavior.
+- [x] Add tests for playback state, seek controls, video-derived phase mapping, and overlay behavior.
+- [x] Verify the two supplied videos and updated dashboard at desktop and narrow laptop widths.
+- [x] Make the dev and production npm scripts Windows-friendly so `pnpm dev` and `pnpm start` work directly in PowerShell.
+- [x] Add explicit tests for play/pause state transitions, ±5-second camera stepping, and seek synchronization helpers.
+- [x] Add explicit overlay-state assertions for person boxes, smoke/fire labels, and obstruction state at captured video timestamps.
+- [x] Capture the updated dashboard at a narrow-laptop viewport after the video-player changes and document the result.
+- [x] Document the supplied-video attachment verification boundary: local browser files cannot be injected into the automated preview, so manual attachment remains part of the laptop rehearsal.
+- [x] Prevent the incident title from awkwardly wrapping at the narrow-laptop breakpoint while preserving mobile wrapping below the compact breakpoint.
+- [x] Add a pure seek-synchronization helper for replay time and video element time, including clamping and drift detection.
+- [x] Add timestamp-based overlay tests covering person boxes, smoke labels, fire labels, and obstruction at 0s, 8s, 17s, 24s, and 29s.
+- [x] Add a browser-style fullscreen toggle that preserves the visible operator shell and bottom navigation.
+- [x] Recompose the dashboard workspace to keep camera feed, camera list, triage notifications, and sensor bank adjacent like the reference layout.
+- [x] Make person tracking boxes move with stable person IDs across replay time instead of using fixed boxes or incorrect counts.
+- [x] Replace incorrect person diagnoses with live priority-number and danger-percentage notifications only.
+- [x] Add stable deployed/not-deployed state per person with green/yellow/red priority colors and blinking yellow attention indicator.
+- [x] Tune the kitchen video profile so smoke and fire are detected progressively at the observed clip timestamps.
+- [x] Add tests for stable IDs, moving track positions/counts, triage ordering/status colors, fullscreen state, and kitchen smoke/fire thresholds.
+- [x] Capture updated desktop and narrow-laptop screenshots after this refinement pass.
+- [x] Implement an in-page expanded operator mode that enlarges the workspace without hiding browser chrome or the visible bottom/footer navigation, while retaining browser fullscreen as an optional action.
+- [x] Trim each person notification to stable person ID, priority rank, danger percentage, deployment state, and high-priority indicator only.
+- [x] Verify the expanded mode and trimmed triage rows in screenshots and tests.
+- [x] Retain browser fullscreen as a separate optional action while keeping FULLSCREEN as the safe in-page expanded mode.
+- [x] Add a deterministic local preview fixture toggle for visually verifying trimmed person triage rows without uploading real files.
+- [x] Capture and document an expanded-mode screenshot with the footer/status band visible.
+- [x] Capture a screenshot with FULLSCREEN in-page expanded mode actively enabled and verify the footer/status band remains visible.
+- [x] Document the active expanded-mode screenshot result in the verification notes or README.
